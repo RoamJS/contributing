@@ -48,8 +48,24 @@ Include a short Loom video for **every PR** (UI, backend, refactor, infra—ever
 - Narrate what you changed and why
 - Paste the Loom link in the PR description
 
-Examples of good PRs:
+Examples of good PR videos:
 - https://github.com/RoamJS/query-builder/pull/265
+
+### 5) CodeRabbit Review (Required Before Tagging for Review)
+
+Before requesting human review:
+
+- Trigger CodeRabbit by commenting on the PR:
+
+`@coderabbitai full review`
+
+- Wait for the review to complete.
+- Address all actionable comments.
+- Ensure CI passes again after fixes.
+
+If large/significant changes were made, repeat with
+
+`@coderabbitai review`
 
 ## What Makes a PR Reviewable
 
