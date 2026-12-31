@@ -100,6 +100,6 @@ Once your PR:
 - Includes the required Loom video
 - Clearly explains what changed and how it was verified
 
-👉 Tag `@mdroidian` in a comment or request them as a reviewer.
+👉 Tag `@michaeljgartner` in a comment or request them as a reviewer.
 
 Only tag for review after all requirements above are completed.
